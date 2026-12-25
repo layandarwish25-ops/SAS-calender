@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SAS Appointments Calendar</title>
+<title>SAS Appointments Calendar (24h)</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
@@ -357,7 +357,7 @@ function renderMain(){
   if(k===today){const nm=new Date().getHours()*60+new Date().getMinutes();if(nm>=H0*60&&nm<=H1*60)h+=`<div class="nowl" style="top:${(nm-H0*60)/60*PX}px"></div>`}
   h+='</div>'}
  body.innerHTML=h+'</div>'+(total?'':'<p class="empty">No appointments here. Click a time slot to book one.</p>');
- if(!body.dataset.s){body.scrollTop=(8-H0)*PX-14;body.dataset.s=1}
+ if(!body.dataset.s){body.scrollTop=0;body.dataset.s=1}
 }
 const render=()=>{renderSide();renderMain()};
 
