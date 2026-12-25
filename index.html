@@ -280,7 +280,7 @@ const hm=m=>pad(Math.floor(m/60))+':'+pad(m%60);
 const t12=t=>{let m=mins(t),h=Math.floor(m/60);return((h+11)%12+1)+':'+pad(m%60)+(h<12?' am':' pm')};
 const MON=['January','February','March','April','May','June','July','August','September','October','November','December'];
 const DOW=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
-const H0=7,H1=21,PX=48;
+const H0=0,H1=24,PX=48;
 
 // Starting setup shown until someone saves their own; edit it in "Manage branches & employees".
 const DEFAULT={branches:[{id:'b1',name:'Mayfield',color:'#e8590c'},{id:'b2',name:'Kensington',color:'#1c7ed6'},{id:'b3',name:'Home Office',color:'#2f9e44'}],
